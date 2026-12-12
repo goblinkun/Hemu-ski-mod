@@ -17,7 +17,7 @@
 | 项 | 值 |
 |---|---|
 | 作品名 | 禾木滑雪模拟器 / 禾木 · 吉克普林 \| Jikepulin |
-| 作者 | B 站 UP 主 **胖蟹的小号**（UID `5551432`） |
+| 作者 | B 站 UP 主 **胖蟹的小号**（UID `5551432`） Github疑似账号：eric1hua|
 | 发布平台 | bilibili Toy（网页互动内容平台 <https://www.bilibilitoy.com/>） |
 | 游戏地址 | <https://www.bilibili.com/toy/hemu-ski> |
 | 作者宣传视频 | [BV1uTCjzRE1B](https://www.bilibili.com/video/BV1uTCjzRE1B/)（联机功能上线）、[BV1Fskhz1EYT](https://www.bilibili.com/video/BV1Fskhz1EYT/) |
@@ -49,13 +49,7 @@
 - **原作相关部分**（`wanlong/` 内的引擎构建产物等）：**不随本仓库授权**，著作权归胖蟹的小号，仅作本地个人实验留存，禁止商用与再分发。
 - 如果原作者认为本仓库侵犯了其权益，请提 Issue 或通过 B 站私信联系，我会立刻**删除相关文件或整个仓库**，不做任何争辩。
 
-## GitHub 上有没有别人上传过这款游戏
 
-2026-12-12 用 GitHub 仓库搜索核对过（关键词 `hemu-ski`、`hemu ski`、`jikepulin`、`toy-ski`、`bilibili toy`、`getyeyu`）：
-
-- **没有发现《禾木滑雪模拟器》游戏本体的公开镜像/源码仓库**，`getyeyu` 搜不到任何仓库。
-- 名字相近的只有 GitHub 用户 **eric1hua** 的十来个 `hemu-ski-*` 仓库（如 `hemu-ski-orig-game`、`hemu-ski-carve-game`、`hemu-ski-snow-lab`）。从文件结构看（`assets/main-*.js`、`GLTFLoader`、`models/*.glb`、Terrarium 高程），那是**他本人自研的另一个三维禾木滑雪项目**，不是 B 站这款游戏的拷贝，也和本项目无关。
-- 也就是说，这个仓库里的魔改实现目前是独立的一份，没有基于他人的二次开发成果。
 
 ## 运行
 
