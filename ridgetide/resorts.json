@@ -1,0 +1,284 @@
+{
+  "_note": "雪场配置层。加新雪场只改这里 + 补对应数据文件，前端不再写死任何雪场。location 参数用 id，六个 id 一律用汉语拼音，不混英文名。aliases 只为公众号已推过的老链接兜底，命中后地址栏会自动规整成新 id。badge 不再是手写文案：页面按 status 的 date 跟本机日期算，所以这里留空，只当状态加载完之前的占位。",
+  "default": "wanlong",
+  "aliases": {
+    "thaiwoo": "taiwu",
+    "ruyi": "xueruyi"
+  },
+  "resorts": [
+    {
+      "id": "wanlong",
+      "name": "万龙",
+      "pistes": "data/pistes_wl.geojson",
+      "lifts": "data/lifts_wl.geojson",
+      "stations": "data/stations.geojson",
+      "poi": "data/poi.geojson",
+      "status": "data/status.json",
+      "tiles": [
+        "tiles/webp/{z}/{y}/{x}.webp"
+      ],
+      "tileBounds": [
+        115.15,
+        40.7,
+        115.65,
+        41.2
+      ],
+      "maxBounds": [
+        115.29,
+        40.86,
+        115.51,
+        41.04
+      ],
+      "zoomNudge": 0.25,
+      "trackWord": "龙道",
+      "badge": "",
+      "source": "万龙官方公众号",
+      "region": "chongli"
+    },
+    {
+      "id": "yunding",
+      "name": "云顶",
+      "pistes": "data/pistes_yd.geojson",
+      "lifts": "data/lifts_yd.geojson",
+      "stations": "data/stations_yd.geojson",
+      "poi": "data/poi_yd.geojson",
+      "status": "data/status_yd.json",
+      "tiles": [
+        "tiles/webp/{z}/{y}/{x}.webp"
+      ],
+      "tileBounds": [
+        115.15,
+        40.7,
+        115.65,
+        41.2
+      ],
+      "maxBounds": [
+        115.37,
+        40.9,
+        115.47,
+        41.0
+      ],
+      "zoomNudge": 0.35,
+      "trackWord": "花道",
+      "badge": "",
+      "source": "云顶官方公众号",
+      "zoomNudgeMobile": 0.5,
+      "region": "chongli"
+    },
+    {
+      "id": "fulong",
+      "name": "富龙",
+      "pistes": "data/pistes_fl.geojson",
+      "lifts": "data/lifts_fl.geojson",
+      "stations": "data/stations_fl.geojson",
+      "poi": "data/poi_fl.geojson",
+      "status": "data/status_fl.json",
+      "tiles": [
+        "tiles/webp/{z}/{y}/{x}.webp"
+      ],
+      "tileBounds": [
+        115.15,
+        40.7,
+        115.65,
+        41.2
+      ],
+      "maxBounds": [
+        115.272,
+        40.938,
+        115.338,
+        40.998
+      ],
+      "zoomNudge": 0.42,
+      "zoomNudgeMobile": 0.6,
+      "trackWord": "雪道",
+      "badge": "",
+      "source": "富龙官方公众号",
+      "region": "chongli"
+    },
+    {
+      "id": "taiwu",
+      "name": "太舞",
+      "pistes": "data/pistes_tw.geojson",
+      "lifts": "data/lifts_tw.geojson",
+      "stations": "data/stations_tw.geojson",
+      "poi": "data/poi_tw.geojson",
+      "status": "data/status_tw.json",
+      "tiles": [
+        "tiles/webp/{z}/{y}/{x}.webp"
+      ],
+      "tileBounds": [
+        115.15,
+        40.7,
+        115.65,
+        41.2
+      ],
+      "maxBounds": [
+        115.412,
+        40.86,
+        115.472,
+        40.904
+      ],
+      "zoomNudge": 0.48,
+      "zoomNudgeMobile": 0.64,
+      "trackWord": "雪道",
+      "badge": "",
+      "source": "太舞官方开板计划",
+      "region": "chongli"
+    },
+    {
+      "id": "cuiyunshan",
+      "name": "翠云山",
+      "pistes": "data/pistes_cy.geojson",
+      "lifts": "data/lifts_cy.geojson",
+      "stations": "data/stations_cy.geojson",
+      "poi": "data/poi_cy.geojson",
+      "status": "data/status_cy.json",
+      "tiles": [
+        "tiles/webp/{z}/{y}/{x}.webp"
+      ],
+      "tileBounds": [
+        115.15,
+        40.7,
+        115.65,
+        41.2
+      ],
+      "maxBounds": [
+        115.284,
+        40.978,
+        115.334,
+        41.014
+      ],
+      "zoomNudge": 0.42,
+      "zoomNudgeMobile": 0.6,
+      "trackWord": "星座道",
+      "badge": "",
+      "source": "崇礼官方运营日期表",
+      "region": "chongli"
+    },
+    {
+      "id": "xueruyi",
+      "name": "雪如意",
+      "pistes": "data/pistes_ry.geojson",
+      "lifts": "data/lifts_ry.geojson",
+      "stations": "data/stations_ry.geojson",
+      "poi": "data/poi_ry.geojson",
+      "status": "data/status_ry.json",
+      "tiles": [
+        "tiles/webp/{z}/{y}/{x}.webp"
+      ],
+      "tileBounds": [
+        115.15,
+        40.7,
+        115.65,
+        41.2
+      ],
+      "maxBounds": [
+        115.43,
+        40.862,
+        115.535,
+        40.98
+      ],
+      "zoomNudge": 0.44,
+      "zoomNudgeMobile": 0.44,
+      "trackWord": "道",
+      "badge": "",
+      "source": "崇礼滑雪旅游接待中心雪如意雪道参数表",
+      "region": "chongli"
+    },
+    {
+      "id": "beidahu",
+      "name": "北大湖",
+      "pistes": "data/pistes_bdh.geojson",
+      "lifts": "data/lifts_bdh.geojson",
+      "stations": "data/stations_bdh.geojson",
+      "poi": "data/poi_bdh.geojson",
+      "status": "data/status_beidahu.json",
+      "tiles": [
+        "tiles/webp/{z}/{y}/{x}.webp"
+      ],
+      "tileBounds": [
+        126.35,
+        43.2,
+        126.9,
+        43.62
+      ],
+      "maxBounds": [
+        126.56,
+        43.385,
+        126.675,
+        43.44
+      ],
+      "zoomNudge": 0.62,
+      "zoomNudgeMobile": 0.5,
+      "trackWord": "雪道",
+      "badge": "",
+      "source": "北大湖官方公告",
+      "_note": "外区第一场。几何来自 OpenSkiMap 整包（data/_source/），由 import_openskimap.py 转换，坐标 WGS-84 带海拔，未用 DEM；瓦片与崇礼共用 tiles/img/（全球 z/x/y 网格，编号不重叠）。11-15 起 POI 的 base 点改为手工录入的奥体中心雪具大厅（带 _source=manual），重跑 import_openskimap.py 会保留。",
+      "region": "northeast"
+    },
+    {
+      "id": "shl",
+      "name": "松花湖",
+      "region": "northeast",
+      "pistes": "data/pistes_shl.geojson",
+      "lifts": "data/lifts_shl.geojson",
+      "stations": "data/stations_shl.geojson",
+      "poi": "data/poi_shl.geojson",
+      "status": "data/status_shl.json",
+      "tiles": [
+        "tiles/webp/{z}/{y}/{x}.webp"
+      ],
+      "tileBounds": [
+        126.35,
+        43.45,
+        126.88,
+        43.9
+      ],
+      "maxBounds": [
+        126.58,
+        43.65,
+        126.648,
+        43.696
+      ],
+      "zoomNudge": 0.62,
+      "zoomNudgeMobile": 0.5,
+      "trackWord": "雪道",
+      "badge": "",
+      "source": "松花湖官方公告",
+      "_note": "东北第二场。几何来自 OpenSkiMap 官方整包（skiArea a61289e1...），坐标 WGS-84 带海拔，未用 DEM；瓦片与崇礼/北大湖共用 tiles/img/。开放名单尚未接入，status 不写 open 字段走 NO_STATUS。",
+      "unopened": true
+    },
+    {
+      "id": "cbs",
+      "name": "长白山万达",
+      "region": "northeast",
+      "pistes": "data/pistes_cbs.geojson",
+      "lifts": "data/lifts_cbs.geojson",
+      "stations": "data/stations_cbs.geojson",
+      "poi": "data/poi_cbs.geojson",
+      "status": "data/status_cbs.json",
+      "tiles": [
+        "tiles/webp/{z}/{y}/{x}.webp"
+      ],
+      "tileBounds": [
+        127.25,
+        41.9,
+        127.73,
+        42.3
+      ],
+      "maxBounds": [
+        127.468,
+        42.08,
+        127.518,
+        42.122
+      ],
+      "zoomNudge": 0.62,
+      "zoomNudgeMobile": 0.5,
+      "trackWord": "雪道",
+      "badge": "",
+      "source": "长白山万达官方公告",
+      "_note": "东北第三场（万达 ChangBaiShan International Resort，skiArea ed6c2888...，在 OpenSkiMap 里是 Point 不是多边形）。几何来自官方整包，WGS-84 带海拔。开放名单尚未接入，status 不写 open 走 NO_STATUS。",
+      "unopened": true
+    }
+  ]
+}

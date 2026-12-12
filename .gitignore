@@ -1,0 +1,20 @@
+# 逆向提取的原版游戏资源与反混淆源码（版权原因不入库，需自行获取）
+/game/
+/deob/
+/jinshanling/
+
+# 调试 / 截图 / 临时产物
+/.screenshots/
+probe_*.png
+re_*.png
+*_loaded.jpg
+wanlong_skiing.jpg
+report.html
+_rt_*.json
+_rt_*.html
+
+# 运行时
+*.log
+*.pid
+node_modules/
+.pids/
