@@ -14,7 +14,6 @@ http://127.0.0.1:8850
 
 ```
 .\start.ps1 wanlong 8850     # 万龙（默认）
-.\start.ps1 jinshanling 8850 # 金山岭（自动生成的 demo，1 条雪道）
 ```
 
 ## 关闭
@@ -57,9 +56,12 @@ http://127.0.0.1:8850
 
 ## 重新构建 / 换雪场
 
+> 本仓库出于版权原因未包含逆向提取的原版资源（`game/`）与反混淆源码（`deob/`），
+> 因此下面的 `tools/build.js` 重建流程需自备这两份内容才能运行；直接玩用 `start.bat` 即可。
+
 ```
 node tools/build.js <目录名>     # 从 deob/ 反混淆源码 + 补丁重新打包到该目录
 node tools/server.js --dir <目录名> --port 8850
 ```
 
-已有 `world.json` + `dem.json` 的目录（`wanlong/`、`jinshanling/`）可直接构建；新雪场的 DEM / 世界生成见 `tools/` 下的脚本。
+已有 `world.json` + `dem.json` 的目录（`wanlong/`）可直接构建；新雪场的 DEM / 世界生成见 `tools/` 下的脚本。
